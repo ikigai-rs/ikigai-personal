@@ -1,6 +1,6 @@
 [package]
 name = "ikigai-personal"
-version = "0.10.2"
+version = "0.11.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Personal contexts for ikigai — OS-backed resources (contacts, calendar, availability) under urn:personal:*. macOS-first; Windows and Linux build but report unsupported for now."
@@ -12,9 +12,9 @@ keywords = ["ikigai", "roc", "personal", "calendar", "contacts"]
 categories = ["os"]
 
 [dependencies]
-# Core 0.4.3 provides optional argument readers.
-ikigai-core = "0.4.3" # ActionSpec (per-verb contracts)
-ikigai-http = "0.8.0" # auth::basic — the shared Authorization helper
+# Core 0.5 cascade: 0.5.7 enables clean reuse by default.
+ikigai-core = "0.5.7" # ActionSpec (per-verb contracts)
+ikigai-http = "0.9.0" # auth::basic — the shared Authorization helper
 # Decodes the uid captured from urn:personal:calendar:event:uid:{uid}; already in the
 # graph through url.
 percent-encoding = "2.3"
